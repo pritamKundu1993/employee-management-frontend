@@ -1,0 +1,26 @@
+@import url('https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=JetBrains+Mono:wght@300;400;500&display=swap');
+
+@import 'tailwindcss';
+
+* {
+    font-family: 'JetBrains Mono', monospace;
+    box-sizing: border-box;
+}
+
+h1,
+h2,
+h3,
+.font-display {
+    font-family: 'Syne', sans-serif;
+}
+
+::-webkit-scrollbar {
+    width: 5px;
+}
+::-webkit-scrollbar-track {
+    background: #080810;
+}
+::-webkit-scrollbar-thumb {
+    background: #252535;
+    border-radius: 99px;
+}
