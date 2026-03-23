@@ -33,7 +33,7 @@ export default function EmployeeList() {
     const [loading, setLoading] = useState(true);
     const [deletingId, setDeletingId] = useState<number | null>(null);
 
-    const fetchEmployees = useCallback(async (q: string) => {
+    const fetchEmployees = useCallback(async (q?: string) => {
         setLoading(true);
         try {
             const url = q ? `/employees?search=${encodeURIComponent(q)}` : '/employees';
@@ -175,7 +175,7 @@ export default function EmployeeList() {
 
                             {/* Body */}
                             <div className="p-4">
-                                <p className="font-display font-bold text-base truncate mb-0.5">
+                                <p className="font-display font-bold text-base truncate mb-0.5 text-emerald-400">
                                     {emp.name}
                                 </p>
                                 <p className="text-xs text-slate-500 truncate mb-3">{emp.email}</p>
